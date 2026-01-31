@@ -1,0 +1,35 @@
+.family-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff5f8;
+}
+
+.family-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 350px;
+}
+
+.family-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.family-list li {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.family-actions button {
+  margin: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

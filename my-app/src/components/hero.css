@@ -1,0 +1,83 @@
+/* Hero Section */
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1523438885200-e635ba2c371e");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dark overlay */
+.hero-overlay {
+  width: 100%;
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Content */
+.hero-content {
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+}
+
+/* Title */
+.hero-title {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  font-family: "Georgia", serif;
+}
+
+/* Subtitle */
+.hero-subtitle {
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.hero-button {
+  padding: 14px 32px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  background-color: #e91e63;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #c2185b;
+}
+
+/* ✅ Mobile Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.4rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .hero-button {
+    padding: 12px 26px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+}

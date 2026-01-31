@@ -1,0 +1,51 @@
+.rsvp {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fce4ec;
+  padding: 20px;
+}
+
+.rsvp-container {
+  background: white;
+  padding: 30px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+}
+
+.rsvp-container h2 {
+  text-align: center;
+  color: #d81b60;
+  margin-bottom: 20px;
+}
+
+.rsvp-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.rsvp-container input,
+.rsvp-container select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.rsvp-container button {
+  padding: 12px;
+  background: #d81b60;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .rsvp-container {
+    padding: 20px;
+  }
+}

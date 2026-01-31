@@ -1,0 +1,236 @@
+.akshat-family {
+  min-height: 100vh;
+  position: relative;
+
+  background: 
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.75)
+    ),
+    url('../../public/akshat.jpg') center / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+.family-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  padding: 30px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+}
+
+.family-card h1 {
+  margin-bottom: 10px;
+  color: #b83280;
+}
+
+.family-card p {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.family-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.family-card li {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.family-card button {
+  margin-top: 20px;
+  padding: 10px 22px;
+  background: #b83280;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.poonam-family {
+     min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.family-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  padding: 30px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+}
+
+.family-card h1 {
+  margin-bottom: 10px;
+  color: #b83280;
+}
+
+.family-card p {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.family-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.family-card li {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.family-card button {
+  margin-top: 20px;
+  padding: 10px 22px;
+  background: #b83280;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+ /* Page background */
+.invite-form {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.8)
+    ),
+    url("../../public/akshat.jpg") center / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Card */
+.invite-card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-radius: 22px;
+  padding: 40px 35px;
+  color: #fff;
+  text-align: center;
+
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+  animation: fadeUp 0.7s ease;
+}
+
+/* Title */
+.invite-card h1 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 1px;
+}
+
+/* Inputs */
+.invite-card input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+
+  border-radius: 12px;
+  border: none;
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+}
+
+/* Remove number arrows */
+.invite-card input[type="number"]::-webkit-inner-spin-button,
+.invite-card input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Buttons wrapper */
+.invite-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+/* Buttons */
+.invite-actions button {
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Primary */
+.invite-actions button[type="submit"] {
+  background: linear-gradient(135deg, #e6b566, #c89b3c);
+  color: #2b1d05;
+  font-weight: 600;
+}
+
+.invite-actions button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(230, 181, 102, 0.4);
+}
+
+/* Akshat */
+.view-akshat {
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+
+.view-akshat:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Poonam */
+.view-poonam {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.view-poonam:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .invite-card {
+    padding: 30px 25px;
+  }
+
+  .invite-card h1 {
+    font-size: 1.5rem;
+  }
+}

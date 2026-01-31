@@ -1,0 +1,75 @@
+.akshat-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  /* use user's requested full-screen background */
+  /* use user's requested full-screen background (place akshat.jpg in the project's public/ folder) */
+  background: linear-gradient(rgba(0,0,0,0.36), rgba(0,0,0,0.36)), url("/akshat.jpg") center/cover fixed no-repeat;
+  color: #fff;
+  min-height: 100vh;
+  border-radius: 0;
+  padding-top: 28px;
+}
+.akshat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.akshat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.akshat-card {
+  background: rgba(255,255,255,0.94);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  color: #111827;
+}
+.akshat-avatar {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f6a4c2, #a4d0f6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+.akshat-name {
+  margin: 0;
+  font-size: 1rem;
+  color: #111827;
+}
+.akshat-role {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+.back-btn {
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+@media (max-width: 900px) {
+  .akshat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .akshat-grid {
+    grid-template-columns: 1fr;
+  }
+  .akshat-card {
+    padding: 12px;
+  }
+}
