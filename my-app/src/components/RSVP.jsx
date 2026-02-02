@@ -9,9 +9,9 @@ export default function RSVP() {
   const submitHandler = (e) => {
     e.preventDefault();
 
-    // Navigate to Thank You page with name
+    // Navigate to Thank You page with name and guests
     navigate("/thank-you", {
-      state: { name }
+      state: { name, guests }
     });
   };
 
