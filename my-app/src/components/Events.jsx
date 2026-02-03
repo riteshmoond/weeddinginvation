@@ -12,7 +12,7 @@ export default function Events() {
           className="event-card clickable"
           onClick={() => navigate("/sangeet")}
         >
-          💃 Haldi
+          💃 Ganpati Sthapana
           <br />
           📅 17 April 2026
           <br />
@@ -23,8 +23,11 @@ export default function Events() {
           className="event-card clickable"
           onClick={() => navigate("/haldi")}
         >
-          🌼 Lady Sangeet
+          🌼 GrahShanti
+          <br/>
+          🌼 YagyoPaweet
           <br />
+        🌼 Ladies Sangeet
           📅 18 April 2026
           <br />
           Evening
@@ -34,23 +37,23 @@ export default function Events() {
           className="event-card clickable"
           onClick={() => navigate("/wedding")}
         >
+           🔥 Haldi
+           <br/>
+           Morning
+          <br />
+
           🔥 Wedding
           <br />
           📅 19 April 2026
+          Evening
+          <br/>
+
+           🔥 Reception
           <br />
           Evening
         </div>
 
-        <div
-          className="event-card clickable"
-          onClick={() => navigate("/reception")}
-        >
-          🎉 Reception
-          <br />
-          📅 20 Apil 2026
-          <br />
-          Night
-        </div>
+       
         <div
           className="event-card clickable"
         >

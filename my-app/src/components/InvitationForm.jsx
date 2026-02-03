@@ -30,8 +30,8 @@ export default function InvitationForm() {
           "Kritibala Dwivedi",
           "Ravi Dwivedi",
           "Shuchi Dwivedi",
+          "Ashwin Dwivedi",
           "Sanidhya Dwivedi",
-          "Ashwin Dwivedi"
         ]
       }
     });
@@ -48,6 +48,10 @@ export default function InvitationForm() {
         ]
       }
     });
+  };
+
+  const handleViewPhotos = () => {
+    navigate("/photos");
   };
 
   return (
@@ -90,6 +94,11 @@ export default function InvitationForm() {
             </button>
           </div>
         </form>
+        <div className="invite-after">
+          <button type="button" className="view-photos" onClick={handleViewPhotos}>
+            View Photos
+          </button>
+        </div>
       </div>
     </section>
   );

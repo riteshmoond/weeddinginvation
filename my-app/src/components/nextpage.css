@@ -1,0 +1,78 @@
+/* Styles for NextPage hotel gallery */
+.hotel-page {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 16px;
+  font-family: inherit;
+  color: #222;
+}
+
+.hotel-header h1 {
+  margin: 0 0 6px;
+  font-size: 1.6rem;
+}
+.hotel-sub {
+  margin: 0 0 12px;
+  color: #555;
+}
+
+.hotel-info {
+  margin-bottom: 18px;
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 8px;
+}
+.hotel-info p {
+  margin: 6px 0;
+}
+.map-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #0b66c3;
+  text-decoration: none;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.gallery-item {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  text-align: center;
+}
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.gallery-item figcaption {
+  padding: 8px 10px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-start;
+}
+.back-btn {
+  background: #0b66c3;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.back-btn:hover { opacity: 0.95; }
+
+@media (min-width: 900px) {
+  .gallery { grid-template-columns: repeat(4, 1fr); }
+  .gallery-item img { height: 160px; }
+}

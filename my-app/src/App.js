@@ -17,6 +17,8 @@ import InvitationPreview from "./components/InvitationPreview";
 import LoveStory from "./components/LoveStory";
 import AkshatFamily from "./components/AkshatFamily";
 import PoonamFamily from "./components/PoonamFamily";
+import Image from "./components/Image";
+import Photo from "./components/Photo";
 
 
 const Home = () => (
@@ -41,11 +43,13 @@ export default function App() {
         <Route path="/wedding" element={<Wedding />} />
         <Route path="/reception" element={<Reception />} />
         <Route path="/next" element={<NextPage />} />
+        <Route path="/photos" element={<Photo />} />
         <Route path="/invitation" element={<InvitationForm />} />
         <Route path="/invitation-preview" element={<InvitationPreview />} />
         <Route path="/love-story" element={<LoveStory />} />
         <Route path="/akshat-family" element={<AkshatFamily />} />
         <Route path="/poonam-family" element={<PoonamFamily />} />
+        <Route path="/" element = {<Image/>} />
 
 
 

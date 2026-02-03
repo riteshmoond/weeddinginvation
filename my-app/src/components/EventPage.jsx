@@ -6,7 +6,7 @@ export default function EventsPage() {
 
       <div className="events-wrapper">
         <div className="event-box">
-          <h2>💃 Haldi</h2>
+          <h2> Haldi</h2>
           <p>📅 17 April 2026</p>
           <p>🕖 3:00 PM onwards</p>
           <p>📍 Family Lawn</p>

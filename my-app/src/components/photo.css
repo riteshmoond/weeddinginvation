@@ -1,0 +1,70 @@
+/* Full page background */
+.photo-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  padding: 60px 20px;
+}
+
+/* Hero section */
+.photo-hero {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 40px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.back-home {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #fff;
+  color: #000;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Grid */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Image card */
+.photo-card {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* Clear & responsive images */
+.photo-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover; /* keeps image sharp and fills card */
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* Hover effect */
+.photo-card img:hover {
+  transform: scale(1.05);
+}
+
+/* Mobile fix */
+@media (max-width: 600px) {
+  .photo-card img {
+    height: 220px;
+  }
+
+  .photo-page {
+    background-attachment: scroll;
+  }
+}
